@@ -8,9 +8,14 @@ available.
 ## Requirements
 
 - The source and carrier repositories are **private** and both authorized for
-  the same task; verify carrier access and retention controls before any copy.
+  the same task; confirm authenticated independent authorization for the exact
+  source head/tree and destination owner/repository ID, effective readers,
+  retention and source export guard before any copy. An explicit denial or
+  unavailable required approval means NO MIRROR.
 - The carrier organization has a demonstrably working, available Actions
-  runner and appropriate budget. Do not guess based on organizational name.
+  runner and appropriate budget. Prove capacity with a current source-free
+  probe with actual executed test steps before copying private source. Do not
+  guess based on organizational name or stale successes.
 - The exact source branch commit SHA is approved as a test candidate; no
   source branch or default branch is rewritten.
 - Do **not** export production secrets, credentials, protected environment
@@ -47,8 +52,9 @@ available.
    counts from logs. Record: source commit SHA, source tree SHA, carrier
    repository/temporary branch, carrier commit SHA, carrier tree SHA,
    Actions run/job IDs, toolchain, command, output and resulting conclusion.
-   `queued`, `pending`, `cancelled`, `skipped` and `neutral` are **not**
-   successful test execution.
+   `queued`, `pending`, `cancelled`, `skipped`, `neutral`, `steps=[]`,
+   `steps=null`, and jobs without runner admission are **not** successful test
+   execution. A zero-step failure is NOT_EXECUTED, not a compiler failure.
 7. Re-read the source PR head; if it changed during testing, the evidence is
    stale for the new head. Repeat from its new immutable commit. Remove the
    temporary carrier branch when no longer needed, following retention rules.

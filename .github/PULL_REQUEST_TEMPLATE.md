@@ -12,8 +12,8 @@ What behavior does this change introduce? Link the design issue or existing cont
 ## Validation
 
 - [ ] Unit/integration/negative tests added, or justified
-- [ ] Exact commit SHA and toolchain/build provenance included
-- [ ] CI result linked; skipped/pending checks are not described as passing
+- [ ] Exact head/base, tested integration tree and toolchain/build provenance included; linked receipt records actual case outcomes
+- [ ] CI run/job and actual executed steps linked; skipped, pending, zero-step or null-step runs are NOT_EXECUTED, never passing
 - [ ] Rollback, compatibility and release constraints described
 
 ## Readiness
