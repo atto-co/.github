@@ -10,3 +10,7 @@
 - Do not bypass branch protection or independent approvals. Any migration should be a draft PR until all required checks and reviews pass.
 
 See [Rust-first testing policy](docs/RUST_FIRST_TESTING.md) for migration steps and how to use the guard. This organization-level policy is guidance until each repository integrates it in its own CI.
+
+## AOT and guest memory qualification
+
+Read the [AOT/zero-GC controlled-dynamism policy](docs/AOT_ZERO_GC_DYNAMISM_POLICY.md) when editing language docs, compiler integrations, playground features, runtime/actor behavior or examples. Specify build/execution profile, reachable static dispatch/proxy targets, ownership/cleanup and memory claim. Add positive and negative `.atto` tests and real backend execution before claiming parity. Preserve separate approval/security, Rust-only tooling and existing deployment safeguards.
