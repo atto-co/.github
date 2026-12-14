@@ -1,6 +1,6 @@
 # AttoLang organization policy: AOT and controlled dynamism
 
-**Target / review directive, not a declaration of compiler support.** Follow the canonical [AttoLang language-spec amendment PR #18](https://github.com/ores-truffle-oreslang/attolang-language-spec.md/pull/18) and [Oreslang compiler contributor policy PR #38](https://github.com/ores-truffle-oreslang/.github/pull/38) across AttoLang website, docs, playground, examples, compiler and runtime work.
+**Target / review directive, not a declaration of compiler support.** Follow the canonical [AttoLang language-spec amendment PR #18](https://github.com/atto-lang/attolang-language-spec.md/pull/18) and [Oreslang compiler contributor policy PR #38](https://github.com/atto-lang/.github/pull/38) across AttoLang website, docs, playground, examples, compiler and runtime work.
 
 ## Mandatory author/reviewer checklist
 
