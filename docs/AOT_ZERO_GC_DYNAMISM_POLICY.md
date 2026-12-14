@@ -1,6 +1,6 @@
 # AttoLang organization policy: AOT and controlled dynamism
 
-**Target / review directive, not a declaration of compiler support.** Follow the canonical [AttoLang language-spec amendment PR #18](https://github.com/atto-lang/attolang-language-spec.md/pull/18) and [Oreslang compiler contributor policy PR #38](https://github.com/atto-lang/.github/pull/38) across AttoLang website, docs, playground, examples, compiler and runtime work.
+**Target / review directive, not a declaration of compiler support.** Consult the current [language feature admission contract](https://github.com/atto-lang/atto-spec/blob/main/language/full-aot-feature-admission-v1.md), [platform conformance review gate](https://github.com/atto-lang/atto-platform-conformance/blob/main/docs/AOT_ZERO_GC_CONTROLLED_DYNAMISM_V1.md), and [current language organization governance](https://github.com/atto-lang/.github/blob/main/AGENTS.md).
 
 ## Mandatory author/reviewer checklist
 
